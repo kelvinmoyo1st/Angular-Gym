@@ -6,5 +6,5 @@ const account =
      console.log(Object.values(account));
      console.log(Object.entries(account));
      const entries = Object.entries(account);
-     console.log(entries[0][1]);
+     console.log(entries[1][1]);
     
